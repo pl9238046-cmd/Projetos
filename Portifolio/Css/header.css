@@ -1,0 +1,52 @@
+header {
+    background-color: #222; /* fundo escuro para contraste */
+    padding: 20px 40px; /* ajuste lateral melhor para telas grandes */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo ou título */
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 300;
+    cursor: pointer;
+    color: #fefefe; /* melhor contraste com fundo */
+    transition: color 0.3s ease;
+}
+
+/* Navegação */
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem; /* substitui margin-right */
+}
+
+/* Links do menu */
+header nav a {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #ddd; /* tom suave para não competir com o título */
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover */
+header nav a:hover,
+header h1:hover {
+    color: #ff4c60; /* destaque em cor de contraste */
+    transform: scale(1.05); /* leve zoom ao passar o mouse */
+}
+
+/* Melhor experiência no mobile */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    header nav {
+        margin-top: 15px;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+}
